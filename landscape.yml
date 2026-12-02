@@ -84,7 +84,7 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/aoyama-gakuin-university
             twitter: https://twitter.com/AoyamaGakuinU
             extra:
-              linkedin_url: https://www.linkedin.com/company/%e9%9d%92%e5%b1%b1%e5%ad%a6%e9%99%a2%e5%a4%a7%e5%ad%a6
+              linkedin_url: https://www.linkedin.com/company/%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6
           - item:
             name: Camptocamp
             homepage_url: https://camptocamp.com/
@@ -161,13 +161,6 @@ landscape:
               We transform cars into software-defined vehicles that seamlessly integrate the automotive experience into our digital life, turning the Volkswagen Group into a software-driven mobility provider. CARIAD’s headquarters is located in Germany and co-operates with international Volkswagen Group teams in the US and China. 
               Visit: https://cariad.technology
           - item:
-            name: con terra
-            homepage_url: https://conterra.de/
-            logo: con_terra.svg
-            description: con terra specializes in providing advanced Geographic Information System (GIS) solutions that integrate spatial and non-spatial data, enabling clients to visualize and analyze complex datasets effectively.
-            extra:
-              linkedin_url: https://www.linkedin.com/company/con-terra-gmbh
-          - item:
             name: Cotality
             homepage_url: https://cotality.com/
             logo: cotality.svg
@@ -226,6 +219,10 @@ landscape:
             description: e Foundation is a company that provides deGoogled smartphone operating systems and online services. Their flagship product, /e/OS, offers a privacy-enabled smartphone operating system that prioritizes user data privacy and security. Founded by Gaël Duv...
             extra:
               linkedin_url: https://www.linkedin.com/company/eelo.io
+          - item:
+            name: Fotoshi
+            homepage_url: https://fotoshi.com/
+            logo: fotoshi.svg
           - item:
             name: Fresno County Department of Public Works & Planning
             homepage_url: https://fresnocountyca.gov/
@@ -516,6 +513,10 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/opentravel
           - item:
+            name: Outgoing
+            homepage_url: https://tryoutgoing.com/
+            logo: outgoing.svg
+          - item:
             name: Precisely Holdings, LLC
             homepage_url: https://precisely.com/
             logo: precisely_holdings_llc.svg
@@ -524,6 +525,10 @@ landscape:
             twitter: https://twitter.com/PreciselyData
             extra:
               linkedin_url: https://www.linkedin.com/company/syncsort
+          - item:
+            name: Recode Labs
+            homepage_url: https://recodelabs.org/
+            logo: recode_labs.svg
           - item:
             name: Regrid
             homepage_url: https://regrid.com/
