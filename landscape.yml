@@ -517,6 +517,11 @@ landscape:
             homepage_url: https://tryoutgoing.com/
             logo: outgoing.svg
           - item:
+            name: Pacific Spatial Solutions 株式会社
+            homepage_url: https://pacificspatial.com/
+            logo: pacific_spatial_solutions_zhu_shi_hui_she.svg
+            description: Pacific Spatial Solutions Inc offers geospatial data visualization, AI analysis, and digital twin technology to solve challenges and contribute to communities and environments. They provide comprehensive location information services in collaboration w...
+          - item:
             name: Precisely Holdings, LLC
             homepage_url: https://precisely.com/
             logo: precisely_holdings_llc.svg
