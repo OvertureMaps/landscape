@@ -572,6 +572,11 @@ landscape:
             logo: staer.svg
             description: Staer specializes in developing autonomous spatial intelligence solutions for mobile robot fleets, enabling them to create and continuously update semantic 3D maps, coordinate across various vendors, and enhance their learning capabilities over time.
           - item:
+            name: Treeable
+            homepage_url: https://treeable.com/
+            logo: treeable.svg
+            description: Treeable provides a pioneering Tree Intelligence platform that utilizes satellite, aerial, and LiDAR imagery to detect, model, and manage trees at a global scale, enabling comprehensive understanding and operational management of individual trees withi...
+          - item:
             name: Tripadvisor LLC
             homepage_url: https://tripadvisor.com/
             logo: tripadvisor_llc.svg
