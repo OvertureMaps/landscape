@@ -220,6 +220,11 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/eelo.io
           - item:
+            name: Fika
+            homepage_url: https://fika.org/
+            logo: fika.svg
+            description: Fika.Org is a technology company that specializes in developing innovative software solutions for businesses. Our team of experienced engineers and designers work closely with clients to create custom software applications that streamline operations, i...
+          - item:
             name: Fotoshi
             homepage_url: https://fotoshi.com/
             logo: fotoshi.svg
@@ -243,6 +248,11 @@ landscape:
             homepage_url: https://globalquakemodel.org/
             logo: gem_foundation.svg
             description: GEM Foundation focuses on developing transparent tools and resources for earthquake hazard and risk assessment to enhance global resilience and awareness regarding seismic risks.
+          - item:
+            name: GeoTechnologies
+            homepage_url: https://geot.jp/
+            logo: geotechnologies.svg
+            description: GeoTechnologies leverages big data and technological expertise to address environmental and social challenges through collaborative solutions with industry, government, and academia, all while aiming to fill the Earth with joy.
           - item:
             name: GlobalLogic Inc.
             homepage_url: https://globallogic.com/
