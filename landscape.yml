@@ -86,6 +86,10 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6
           - item:
+            name: Augmap, Inc.
+            homepage_url: https://augmap.ai/
+            logo: augmap_inc.svg
+          - item:
             name: Camptocamp
             homepage_url: https://camptocamp.com/
             logo: camptocamp.svg
