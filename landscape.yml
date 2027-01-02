@@ -32,6 +32,15 @@ landscape:
             twitter: https://twitter.com/TomTom
             extra:
               linkedin_url: https://www.linkedin.com/company/tomtom
+          - item:
+            name: Uber Technologies Inc.
+            homepage_url: https://uber.com/
+            logo: uber_technologies_inc.svg
+            description: Uber Technologies, Inc. provides a smartphone application that connects drivers with people who need a ride. The company's application enables users to arrange and schedule transportation and/or logistics services with third party providers. Uber Technologies serves customers in North, Central, and South Americas, as well as Europe, the Middle East, Africa, and the Asia Pacific. The company has a strategic partnership with Alexandria Real Estate Equities, Inc. Uber Technologies, Inc. was formerly known as UberCab Inc. and changed its name to Uber Technologies, Inc. in October 2010. The company was founded in 2009 and is based in San Francisco, California.
+            crunchbase: https://www.crunchbase.com/organization/uber
+            twitter: https://twitter.com/Uber
+            extra:
+              linkedin_url: https://www.linkedin.com/company/uber.com
       - subcategory:
         name: General
         items:
@@ -165,13 +174,6 @@ landscape:
               We transform cars into software-defined vehicles that seamlessly integrate the automotive experience into our digital life, turning the Volkswagen Group into a software-driven mobility provider. CARIAD’s headquarters is located in Germany and co-operates with international Volkswagen Group teams in the US and China. 
               Visit: https://cariad.technology
           - item:
-            name: Cotality
-            homepage_url: https://cotality.com/
-            logo: cotality.svg
-            description: "Catchword Accelerator is a collection of ultra premium brandable dot com domains created by the world's #1 ranked naming agency. They offer exact dot com domains that merge the best in messaging, memorability, length, and flow, making them ideal for co..."
-            extra:
-              linkedin_url: https://www.linkedin.com/company/corelogic
-          - item:
             name: Cyient Limited
             homepage_url: https://cyient.com/
             logo: cyient_limited.svg
@@ -208,14 +210,6 @@ landscape:
             twitter: https://twitter.com/Cyient
             extra:
               linkedin_url: https://www.linkedin.com/company/cyient
-          - item:
-            name: Development Seed
-            homepage_url: https://developmentseed.org/
-            logo: development_seed.svg
-            description: Development Seed is a company that specializes in building tools that derive useful insights from complex data. They help solve hard social and environmental problems with open data and open technology.
-            crunchbase: https://www.crunchbase.com/organization/development-seed
-            extra:
-              linkedin_url: https://www.linkedin.com/company/development-seed
           - item:
             name: E Foundation
             homepage_url: https://e.foundation/
@@ -443,6 +437,10 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/inframappa
           - item:
+            name: InHotel Sàrl
+            homepage_url: https://inhotel.io/
+            logo: inhotel_sarl.svg
+          - item:
             name: Intellias Global Limited
             homepage_url: https://intellias.com/
             logo: intellias_global_limited.svg
@@ -496,15 +494,6 @@ landscape:
             twitter: https://twitter.com/NeusoftAuto
             extra:
               linkedin_url: https://www.linkedin.com/company/neusoft
-          - item:
-            name: Niantic
-            homepage_url: https://nianticlabs.com/
-            logo: niantic.svg
-            description: Niantic, Inc. is an American software development company based in San Francisco.
-            crunchbase: https://www.crunchbase.com/organization/nianticlabs-google
-            twitter: https://twitter.com/NianticLabs
-            extra:
-              linkedin_url: https://www.linkedin.com/company/niantic
           - item:
             name: Nology
             homepage_url: https://nology.com.br/
@@ -597,15 +586,6 @@ landscape:
             description: Tripadvisor is the world's largest travel guidance platform, offering over a billion reviews and recommendations for hotels, attractions, restaurants, and more. Travelers rely on Tripadvisor to plan their trips, find savings on accommodations, book exp...
             extra:
               linkedin_url: https://www.linkedin.com/company/tripadvisor
-          - item:
-            name: Uber Technologies Inc.
-            homepage_url: https://uber.com/
-            logo: uber_technologies_inc.svg
-            description: Uber Technologies, Inc. provides a smartphone application that connects drivers with people who need a ride. The company's application enables users to arrange and schedule transportation and/or logistics services with third party providers. Uber Technologies serves customers in North, Central, and South Americas, as well as Europe, the Middle East, Africa, and the Asia Pacific. The company has a strategic partnership with Alexandria Real Estate Equities, Inc. Uber Technologies, Inc. was formerly known as UberCab Inc. and changed its name to Uber Technologies, Inc. in October 2010. The company was founded in 2009 and is based in San Francisco, California.
-            crunchbase: https://www.crunchbase.com/organization/uber
-            twitter: https://twitter.com/Uber
-            extra:
-              linkedin_url: https://www.linkedin.com/company/uber.com
           - item:
             name: UC Santa Cruz
             homepage_url: https://ucsc.edu/
